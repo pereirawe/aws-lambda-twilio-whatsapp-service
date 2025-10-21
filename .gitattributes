@@ -1,0 +1,4 @@
+*.bru binary
+.vscode/ workspace
+go.sum linguist-generated
+

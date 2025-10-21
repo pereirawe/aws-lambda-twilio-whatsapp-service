@@ -1,0 +1,5 @@
+.env
+tmp/*
+cmd/api/tmp/*
+bootstrap
+cmd/api/deployment.zip
