@@ -4,6 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"os"
 
 	"github.com/aws/aws-lambda-go/events"
 	"github.com/aws/aws-lambda-go/lambda"
@@ -55,5 +56,12 @@ func Handler(ctx context.Context, event events.APIGatewayProxyRequest) (LambdaRe
 }
 
 func main() {
+
+	// * Para rodar localmente, execute: LOCAL_TEST=true go run *.go
+	if os.Getenv("LOCAL_TEST") == "true" {
+		testLocal()
+		return
+	}
+
 	lambda.Start(Handler)
 }
